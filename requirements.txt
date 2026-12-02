@@ -1,0 +1,8 @@
+numpy
+opencv-python
+onnxruntime
+Pillow
+torch==2.6.0
+torchvision==0.21.0
+timm==0.5.4
+scipy
